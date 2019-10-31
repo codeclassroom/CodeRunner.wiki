@@ -6,10 +6,29 @@ pip install coderunner
 
 # Methods
 The CodeRunner Class provides the following methods
-- ## Run(program_name, language, output, Input)
-Use this for initializing 
-- ## getStatus()
-- ## getError()
-- ## getStandardOutput()
-- ## getTime()
-- ## getMemory())
+## Run(program_name, language, output, Input)
+Use `Run` for initializing your program variables.
+All the arguments are briefly described below
+- **program_name**
+The Program Name must be a string and specifies the file you want to run on Judge.
+- **language**
+Specify the Programming language as a string, currently supported languages are : 
+  1. C (gcc 7.2.0)
+  2. C++ (g++ 7.2.0)
+  3. Java (OpenJDK 8)
+  4. Python (3.6.0)
+
+**Note** : In a _Java_ program the class name should always be `Main`.
+
+## getStatus()
+Use this to submit the Program Files to the Judge0's Server.
+getStatus() returns the following : 
+
+## getError()
+Returns any kind of error which occurred during program execution.
+## getStandardOutput()
+Returns the Standard Output of your program if everything works fine.
+## getTime()
+Returns the program execution time.
+## getMemory()
+Returns the memory consumed by your program
